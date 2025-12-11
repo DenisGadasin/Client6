@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "faeroclient",
+  "version": "5.0",
+  "name": "FaeroClient",
+  "description": "Minecraft utility mod",
+  "authors": ["FaeroClient Team"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/faeroclient/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["yourmod.FaeroClient"]
+  },
+  "mixins": ["faeroclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "fabric": "*",
+    "minecraft": "~1.20.1",
+    "java": ">=17"
+  }
+}

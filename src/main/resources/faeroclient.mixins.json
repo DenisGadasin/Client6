@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "yourmod.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "InGameHudMixin",
+    "GameRendererMixin",
+    "LightmapMixin",
+    "WorldRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "refmap": "FaeroClient-refmap.json"
+}
